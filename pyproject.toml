@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tito-phish"
+version = "1.0.0"
+description = "Verify SPF, DKIM and DMARC and analyse a suspicious email"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "Tito-sploit" }]
+keywords = ["security", "phishing", "email", "spf", "dkim", "dmarc", "forensics"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Topic :: Security",
+  "Topic :: Communications :: Email",
+  "License :: OSI Approved :: MIT License",
+]
+
+[project.scripts]
+tito-phish = "titophish.cli:main"
+
+[tool.setuptools]
+packages = ["titophish"]

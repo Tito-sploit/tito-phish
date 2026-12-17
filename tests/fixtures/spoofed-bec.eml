@@ -1,0 +1,30 @@
+Received: from mail-relay.example.net (mail-relay.example.net [203.0.113.9])
+	by mx.example.org with ESMTP id 4Xy8kL; Wed, 17 Dec 2026 09:58:11 +0200
+Authentication-Results: mx.example.org;
+	spf=softfail smtp.mailfrom=bounce@example.net;
+	dkim=none;
+	dmarc=fail header.from=micros0ft-verify.com
+Return-Path: <bounce@example.net>
+From: "Microsoft 365 Security" <no-reply@micros0ft-verify.com>
+Reply-To: <it-support@micros0ft-help.com>
+To: finance@example.org
+Subject: Urgent: verify your account to avoid suspension
+Date: Wed, 17 Dec 2026 09:57:02 +0200
+Message-ID: <20261217095702.1@relay.example.net>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="b1"
+
+--b1
+Content-Type: text/html; charset="utf-8"
+
+<html><body>
+<p>Your mailbox has reached its limit. Verify now or lose access.</p>
+<p><a href="http://micros0ft-verify.com/login/verify.php?id=88">https://login.microsoftonline.com/verify</a></p>
+</body></html>
+--b1
+Content-Type: application/octet-stream; name="statement.pdf.exe"
+Content-Disposition: attachment; filename="statement.pdf.exe"
+Content-Transfer-Encoding: base64
+
+TVqQAAMAAAAEAAAA//8AALgAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+--b1--
