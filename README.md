@@ -1,5 +1,7 @@
 # Tito Phish
 
+[![tests](https://github.com/Tito-sploit/tito-phish/actions/workflows/tests.yml/badge.svg)](https://github.com/Tito-sploit/tito-phish/actions/workflows/tests.yml)
+
 Analyse a suspicious email properly. Point it at an `.eml` file and it verifies SPF, DKIM and DMARC against live DNS, rebuilds the delivery path from the `Received` headers, lists every link with the tricks that make it a lure, inventories the attachments, and scores the message with a reason for every point.
 
 Written for the work that follows a "is this email real?" question: business email compromise reports, phishing samples a client forwards, and checks on your own domain's mail setup. Python standard library only, no API keys, no third-party packages.
